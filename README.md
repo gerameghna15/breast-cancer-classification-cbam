@@ -1,4 +1,4 @@
-# 🧠 Breast Cancer Classification using Dual-Branch CBAM Model
+# Breast Cancer Classification using Dual-Branch CBAM Model
 
 ## 📌 Overview
 
